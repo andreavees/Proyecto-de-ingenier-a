@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proyecto Final: Catapultas y Muñequitos Impresos en 3D</title>
+    <title>Portafolio de Prácticas de Ingeniería</title>
     <style>
         * {
             margin: 0;
@@ -15,134 +15,160 @@
             font-family: 'Segoe UI', Arial, sans-serif;
             background-color: #f2f5f9;
             color: #243247;
-            line-height: 1.65;
+            line-height: 1.6;
         }
 
         header {
             background: linear-gradient(135deg, #102a43, #176b87);
             color: white;
-            padding: 45px 20px;
+            padding: 50px 20px;
             text-align: center;
         }
 
         header h1 {
-            font-size: 30px;
+            font-size: 32px;
             margin-bottom: 10px;
         }
 
         header p {
             color: #d9e8f0;
-            max-width: 740px;
-            margin: 0 auto 20px;
+            max-width: 720px;
+            margin: 0 auto;
+            font-size: 16px;
         }
 
-        .volver {
-            display: inline-block;
-            color: white;
-            text-decoration: none;
-            border: 1px solid #8bd3dd;
-            padding: 8px 16px;
-            border-radius: 6px;
-            font-size: 14px;
-        }
-
-        .volver:hover {
-            background-color: rgba(255, 255, 255, 0.12);
-        }
-
-        main {
-            max-width: 920px;
-            margin: 35px auto;
+        .contenedor {
+            max-width: 1040px;
+            margin: 40px auto;
             padding: 0 20px;
         }
 
-        .seccion {
+        .practicas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .tarjeta {
             background: white;
             border-radius: 14px;
-            padding: 28px;
-            margin-bottom: 24px;
+            padding: 26px;
             box-shadow: 0 5px 18px rgba(16, 42, 67, 0.07);
             border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
         }
 
-        .seccion h2 {
-            color: #102a43;
-            font-size: 22px;
-            margin-bottom: 14px;
-        }
-
-        .seccion h3 {
+        .numero {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
             color: #176b87;
-            font-size: 18px;
-            margin: 20px 0 10px;
-        }
-
-        .seccion p {
-            color: #334155;
-            margin-bottom: 12px;
-        }
-
-        .seccion ul {
-            margin: 10px 0 16px 24px;
-            color: #334155;
-        }
-
-        .seccion li {
+            text-transform: uppercase;
             margin-bottom: 8px;
+        }
+
+        .tarjeta h3 {
+            color: #102a43;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .tarjeta p {
+            color: #475569;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .boton {
+            display: inline-block;
+            text-align: center;
+            text-decoration: none;
+            background-color: #176b87;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: background-color 0.2s ease;
+        }
+
+        .boton:hover {
+            background-color: #104e64;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Proyecto Final: Diseño y Construcción de Catapultas</h1>
-        <p>Trabajo en equipo en SolidWorks, pruebas de alcance, propuesta de catapulta de precisión e impresión 3D de proyectiles personalizados.</p>
-        <a class="volver" href="../index.html">← Volver al portafolio</a>
+        <h1>Portafolio de Prácticas de Ingeniería</h1>
+        <p>Evidencias, documentación, modelado, prototipos y proyectos desarrollados a lo largo del curso.</p>
     </header>
 
-    <main>
-        <section class="seccion">
-            <h2>1. Introducción</h2>
-            <p>Para este proyecto final trabajamos en equipo en el diseño y fabricación de catapultas pensadas para cumplir distintos retos. La idea principal era plantear soluciones mecánicas distintas según lo que se buscaba lograr en cada lanzamiento, apoyándonos en modelado en SolidWorks y en impresión 3D para darle forma al proyecto.</p>
-            <p>Además de las catapultas, hicimos unos muñequitos como proyectiles tomando como base el escaneo de nuestras propias caras y pasándolos a impresión 3D con filamento, lo que le dio un toque súper personal al proyecto.</p>
-            <p>En este apartado documento cómo se planteó el trabajo, qué pasó con las pruebas y cómo se pensaba resolver el reto de precisión en nuestro avance dentro del equipo.</p>
-        </section>
+    <main class="contenedor">
+        <section class="practicas">
+            <article class="tarjeta">
+                <div>
+                    <div class="numero">PRÁCTICA 01</div>
+                    <h3>Práctica 1</h3>
+                    <p>Evidencias y documentación correspondiente a la primera práctica.</p>
+                </div>
+                <a class="boton" href="Pr%C3%A1ctica%201/index.html">Ver práctica</a>
+            </article>
 
-        <section class="seccion">
-            <h2>2. Modelado en SolidWorks y enfoque del equipo</h2>
-            <p>El proyecto partió de tres propuestas de catapultas desarrolladas en SolidWorks, cada una pensada con un propósito diferente dentro del reto final.</p>
-            <p>Modelar en CAD antes de fabricar ayudó a revisar proporciones, puntos de apoyo, recorrido del brazo y compatibilidad de piezas, aunque en la práctica real siempre surgen ajustes de materiales, tiempos de impresión y pruebas físicas que no se ven igual solo en pantalla.</p>
-            <p>Aunque yo no estuve en todo el desarrollo de cada pieza, fui siguiendo el avance del proyecto, participando en la parte de la catapulta de precisión y en la dinámica general del equipo para sacar adelante la entrega.</p>
-        </section>
+            <article class="tarjeta">
+                <div>
+                    <div class="numero">PRÁCTICA 02</div>
+                    <h3>Práctica 2</h3>
+                    <p>Evidencias y documentación correspondiente a la segunda práctica.</p>
+                </div>
+                <a class="boton" href="Pr%C3%A1ctica%202/index.html">Ver práctica</a>
+            </article>
 
-        <section class="seccion">
-            <h2>3. Catapulta de distancia (meta de 12 m y alcance de 30 m)</h2>
-            <p>Una de las catapultas tenía como objetivo principal alcanzar una distancia mínima de <strong>12 metros</strong>.</p>
-            <p>Ya en las pruebas y en la práctica, el mecanismo respondió bastante bien gracias a su <strong>sistema de ligas</strong>, logrando superar por mucho lo planeado y llegando hasta los <strong>30 metros</strong>. Esto demostró que la acumulación de energía elástica en las ligas y la liberación del brazo fueron suficientes para darle un impulso fuerte y de largo alcance.</p>
-        </section>
+            <article class="tarjeta">
+                <div>
+                    <div class="numero">PRÁCTICA 03</div>
+                    <h3>Práctica 3</h3>
+                    <p>Evidencias y documentación correspondiente a la tercera práctica.</p>
+                </div>
+                <a class="boton" href="Pr%C3%A1ctica%203/index.html">Ver práctica</a>
+            </article>
 
-        <section class="seccion">
-            <h2>4. Catapulta de precisión: cómo iba a funcionar y qué pasó</h2>
-            <p>La segunda catapulta estaba pensada para cumplir el reto de la <strong>precisión</strong>, es decir, buscar tiros más controlados y repetibles en lugar de solo priorizar la máxima distancia.</p>
+            <article class="tarjeta">
+                <div>
+                    <div class="numero">PRÁCTICA 04</div>
+                    <h3>Práctica 4</h3>
+                    <p>Evidencias y documentación correspondiente a la cuarta práctica.</p>
+                </div>
+                <a class="boton" href="Pr%C3%A1ctica%204/index.html">Ver práctica</a>
+            </article>
 
-            <h3>¿Cómo iba a funcionar?</h3>
-            <p>A diferencia de la catapulta de distancia que usaba ligas, esta catapulta de precisión <strong>iba a funcionar con cuerdas</strong>. La idea de usar cuerdas era tener un control más regulable y constante sobre la tensión y el ángulo de salida del brazo, evitando tirones bruscos o variaciones que suelen pasar cuando la elasticidad cambia de un tiro a otro.</p>
-            <p>Al trabajar con cuerdas y un punto de detención o tope bien definido para el brazo lanzador, el lanzamiento se vuelve más predecible: al tensar siempre hasta el mismo punto y liberar de forma limpia, el proyectil sale con una trayectoria más parecida entre un disparo y otro, lo cual es clave cuando lo que importa es acertar y no solo ir lejos.</p>
+            <article class="tarjeta">
+                <div>
+                    <div class="numero">PRÁCTICA 05</div>
+                    <h3>Práctica 5</h3>
+                    <p>Evidencias y documentación correspondiente a la quinta práctica.</p>
+                </div>
+                <a class="boton" href="Pr%C3%A1ctica%205/index.html">Ver práctica</a>
+            </article>
 
-            <h3>¿Qué ocurrió durante la fabricación?</h3>
-            <p>En esta parte trabajamos junto con otro subgrupo del equipo, pero lamentablemente <strong>no nos dio tiempo de terminarla e imprimirla completa</strong>. El avance llegó aproximadamente a la mitad, y durante la noche ocurrió una <strong>falla en la impresora</strong> que impidió terminar la pieza importante de la catapulta a tiempo para la prueba final.</p>
-            <p>A pesar de no haber podido armarla y probarla físicamente por ese contratiempo técnico y de tiempo, el planteamiento mecánico con cuerdas quedó claro como alternativa enfocada en el control del lanzamiento.</p>
-        </section>
+            <article class="tarjeta">
+                <div>
+                    <div class="numero">PRÁCTICA 06</div>
+                    <h3>Práctica 6</h3>
+                    <p>Fabricación de moldes mediante impresión 3D y vaciado de resina.</p>
+                </div>
+                <a class="boton" href="Pr%C3%A1ctica%206/index.html">Ver práctica</a>
+            </article>
 
-        <section class="seccion">
-            <h2>5. Muñequitos impresos en 3D (escaneo facial y filamento)</h2>
-            <p>Como parte del proyecto también fabricamos unos <strong>muñequitos</strong> que iban a ser lanzados por las catapultas.</p>
-            <p>Para hacerlos partimos del <strong>escaneo de nuestras caras</strong> y luego los imprimimos en <strong>3D con filamento</strong>. Convertir un escaneo real en una figura física imprimible implica revisar malla, tamaño y resistencia para que no se rompa fácilmente al manipularla o al recibir el impulso del lanzamiento.</p>
-        </section>
-
-        <section class="seccion">
-            <h2>6. Conclusión</h2>
-            <p>Este proyecto final me dejó ver tanto lo bien que puede funcionar un diseño cuando los materiales responden —como pasó con los 30 metros de la catapulta de ligas— como lo apretados que pueden volverse los tiempos y los imprevistos técnicos cuando dependemos de impresión 3D, como la falla nocturna que frenó la pieza clave de la catapulta de precisión.</p>
-            <p>También me gustó mucho la parte de llevar el escaneo de nuestras caras a muñequitos impresos en filamento y conectar el diseño en SolidWorks con algo tangible y divertido dentro del equipo.</p>
+            <article class="tarjeta">
+                <div>
+                    <div class="numero">PROYECTO FINAL</div>
+                    <h3>Proyecto Final</h3>
+                    <p>Catapultas en SolidWorks, pruebas de alcance, propuesta de precisión y figuras 3D.</p>
+                </div>
+                <a class="boton" href="Proyecto%20final/index.html">Ver proyecto</a>
+            </article>
         </section>
     </main>
 </body>
