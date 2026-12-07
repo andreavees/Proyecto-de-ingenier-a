@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Final: Catapultas y Muñequitos Impresos en 3D</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f2f5f9;
+            color: #243247;
+            line-height: 1.65;
+        }
+
+        header {
+            background: linear-gradient(135deg, #102a43, #176b87);
+            color: white;
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #d9e8f0;
+            max-width: 740px;
+            margin: 0 auto 20px;
+        }
+
+        .volver {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            border: 1px solid #8bd3dd;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .volver:hover {
+            background-color: rgba(255, 255, 255, 0.12);
+        }
+
+        main {
+            max-width: 920px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .seccion {
+            background: white;
+            border-radius: 14px;
+            padding: 28px;
+            margin-bottom: 24px;
+            box-shadow: 0 5px 18px rgba(16, 42, 67, 0.07);
+            border: 1px solid #e2e8f0;
+        }
+
+        .seccion h2 {
+            color: #102a43;
+            font-size: 22px;
+            margin-bottom: 14px;
+        }
+
+        .seccion h3 {
+            color: #176b87;
+            font-size: 18px;
+            margin: 20px 0 10px;
+        }
+
+        .seccion p {
+            color: #334155;
+            margin-bottom: 12px;
+        }
+
+        .seccion ul {
+            margin: 10px 0 16px 24px;
+            color: #334155;
+        }
+
+        .seccion li {
+            margin-bottom: 8px;
+        }
+
+        .nota-liga {
+            background-color: #f8fafc;
+            border-left: 4px solid #176b87;
+            padding: 14px 16px;
+            border-radius: 8px;
+            margin-top: 14px;
+            font-size: 14.5px;
+            color: #334155;
+        }
+
+        .nota-liga a {
+            color: #176b87;
+            font-weight: 600;
+            word-break: break-all;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Proyecto Final: Diseño y Construcción de Catapultas</h1>
+        <p>Trabajo en equipo en SolidWorks, pruebas de alcance, propuesta de catapulta de precisión e impresión 3D de proyectiles personalizados.</p>
+        <a class="volver" href="../index.html">← Volver al portafolio</a>
+    </header>
+
+    <main>
+        <section class="seccion">
+            <h2>1. Introducción</h2>
+            <p>Para este proyecto final trabajamos en equipo en el diseño y fabricación de catapultas pensadas para cumplir distintos retos. La idea principal era plantear soluciones mecánicas distintas según lo que se buscaba lograr en cada lanzamiento, apoyándonos en modelado en SolidWorks y en impresión 3D para darle forma al proyecto.</p>
+            <p>Además de las catapultas, hicimos unos muñequitos como proyectiles tomando como base el escaneo de nuestras propias caras y pasándolos a impresión 3D con filamento, lo que le dio un toque súper personal al proyecto.</p>
+            <p>En este apartado documento cómo se planteó el trabajo, qué pasó con las pruebas y cómo se pensaba resolver el reto de precisión, complementando también el seguimiento general del equipo.</p>
+            <div class="nota-liga">
+                <strong>Referencia del trabajo en equipo:</strong> Parte de la documentación y el seguimiento del proyecto también se consultan en el sitio del equipo:
+                <a href="https://alele20011.github.io/Intro-Mecatronica/Oliver/ProyectoFinalCatapulta/" target="_blank" rel="noopener noreferrer">https://alele20011.github.io/Intro-Mecatronica/Oliver/ProyectoFinalCatapulta/</a>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>2. Modelado en SolidWorks y enfoque del equipo</h2>
+            <p>El proyecto partió de tres propuestas de catapultas desarrolladas en SolidWorks, cada una pensada con un propósito diferente dentro del reto final.</p>
+            <p>Modelar en CAD antes de fabricar ayudó a revisar proporciones, puntos de apoyo, recorrido del brazo y compatibilidad de piezas, aunque en la práctica real siempre surgen ajustes de materiales, tiempos de impresión y pruebas físicas que no se ven igual solo en pantalla.</p>
+            <p>Aunque yo no estuve en todo el desarrollo de cada pieza, fui siguiendo el avance del proyecto, participando en la parte de la catapulta de precisión y en la dinámica general del equipo para sacar adelante la entrega.</p>
+        </section>
+
+        <section class="seccion">
+            <h2>3. Catapulta de distancia (meta de 12 m y alcance de 30 m)</h2>
+            <p>Una de las catapultas tenía como objetivo principal alcanzar una distancia mínima de <strong>12 metros</strong>.</p>
+            <p>Ya en las pruebas y en la práctica, el mecanismo respondió bastante bien gracias a su <strong>sistema de ligas</strong>, logrando superar por mucho lo planeado y llegando hasta los <strong>30 metros</strong>. Esto demostró que la acumulación de energía elástica en las ligas y la liberación del brazo fueron suficientes para darle un impulso fuerte y de largo alcance.</p>
+        </section>
+
+        <section class="seccion">
+            <h2>4. Catapulta de precisión: cómo iba a funcionar y qué pasó</h2>
+            <p>La segunda catapulta estaba pensada para cumplir el reto de la <strong>precisión</strong>, es decir, buscar tiros más controlados y repetibles en lugar de solo priorizar la máxima distancia.</p>
+
+            <h3>¿Cómo iba a funcionar?</h3>
+            <p>A diferencia de la catapulta de distancia que usaba ligas, esta catapulta de precisión <strong>iba a funcionar con cuerdas</strong>. La idea de usar cuerdas era tener un control más regulable y constante sobre la tensión y el ángulo de salida del brazo, evitando tirones bruscos o variaciones que suelen pasar cuando la elasticidad cambia de un tiro a otro.</p>
+            <p>Al trabajar con cuerdas y un punto de detención o tope bien definido para el brazo lanzador, el lanzamiento se vuelve más predecible: al tensar siempre hasta el mismo punto y liberar de forma limpia, el proyectil sale con una trayectoria más parecida entre un disparo y otro, lo cual es clave cuando lo que importa es acertar y no solo ir lejos.</p>
+
+            <h3>¿Qué ocurrió durante la fabricación?</h3>
+            <p>En esta parte trabajamos junto con otro subgrupo del equipo, pero lamentablemente <strong>no nos dio tiempo de terminarla e imprimirla completa</strong>. El avance llegó aproximadamente a la mitad, y durante la noche ocurrió una <strong>falla en la impresora</strong> que impidió terminar la pieza importante de la catapulta a tiempo para la prueba final.</p>
+            <p>A pesar de no haber podido armarla y probarla físicamente por ese contratiempo técnico y de tiempo, el planteamiento mecánico con cuerdas quedó claro como alternativa enfocada en el control del lanzamiento.</p>
+        </section>
+
+        <section class="seccion">
+            <h2>5. Muñequitos impresos en 3D (escaneo facial y filamento)</h2>
+            <p>Como parte del proyecto también fabricamos unos <strong>muñequitos</strong> que iban a ser lanzados por las catapultas.</p>
+            <p>Para hacerlos partimos del <strong>escaneo de nuestras caras</strong> y luego los imprimimos en <strong>3D con filamento</strong>. Convertir un escaneo real en una figura física imprimible implica revisar malla, tamaño y resistencia para que no se rompa fácilmente al manipularla o al recibir el impulso del lanzamiento.</p>
+        </section>
+
+        <section class="seccion">
+            <h2>6. Conclusión</h2>
+            <p>Este proyecto final me dejó ver tanto lo bien que puede funcionar un diseño cuando los materiales responden —como pasó con los 30 metros de la catapulta de ligas— como lo apretados que pueden volverse los tiempos y los imprevistos técnicos cuando dependemos de impresión 3D, como la falla nocturna que frenó la pieza clave de la catapulta de precisión.</p>
+            <p>También me gustó mucho la parte de llevar el escaneo de nuestras caras a muñequitos impresos en filamento y conectar el diseño en SolidWorks con algo tangible y divertido dentro del equipo.</p>
+        </section>
+    </main>
+</body>
+</html>
